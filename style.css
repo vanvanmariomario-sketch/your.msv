@@ -1,0 +1,264 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f1f5f9;
+}
+
+/* NAVIGATION */
+nav{
+    background:#082f49;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    flex-wrap:wrap;
+    border-bottom:4px solid #facc15;
+}
+
+.logo{
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.logo span{
+    background:#facc15;
+    color:#082f49;
+    padding:5px 12px;
+    border-radius:10px;
+    margin-right:10px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav ul li{
+    margin:5px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    border-radius:8px;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+nav ul li a:hover,
+nav ul li a.active{
+    background:#facc15;
+    color:#082f49;
+}
+
+/* COMMON */
+section{
+    min-height:100vh;
+    padding:80px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#082f49;
+    font-size:40px;
+}
+
+/* HOME PAGE DESIGN */
+#home{
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.home-content h1{
+    font-size:60px;
+}
+
+.home-content p{
+    margin-top:20px;
+    font-size:22px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#facc15;
+    color:#082f49;
+    padding:12px 25px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* ABOUT DESIGN */
+#about{
+    background:white;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    align-items:center;
+}
+
+.about-grid img{
+    width:100%;
+    border-radius:20px;
+}
+
+.about-text{
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* COURSES DESIGN */
+#courses{
+    background:#e2e8f0;
+}
+
+.course-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.course-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:0.3s;
+}
+
+.course-card:hover{
+    transform:translateY(-10px);
+}
+
+.course-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.course-card h3{
+    padding:20px;
+    color:#082f49;
+}
+
+/* TRAINERS DESIGN */
+#trainers{
+    background:#0f172a;
+    color:white;
+}
+
+.trainer-grid{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.trainer-card{
+    background:#1e293b;
+    width:300px;
+    padding:20px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.trainer-card img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #facc15;
+}
+
+/* CONTACT DESIGN */
+#contact{
+    background:white;
+}
+
+.contact-box{
+    max-width:700px;
+    margin:auto;
+    background:#f8fafc;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.contact-box input,
+.contact-box textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+.contact-box button{
+    background:#facc15;
+    border:none;
+    padding:15px 25px;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    background:#082f49;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+    .home-content h1{
+        font-size:35px;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:10px;
+    }
+
+}
